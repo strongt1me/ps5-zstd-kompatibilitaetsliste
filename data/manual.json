@@ -3917,6 +3917,7 @@
           "Ordner auf externer USB-Platte",
           "Objekte laden teils spät (kleine Grafikfehler)",
           "mit Backport-Patches (9.00/12.00) Absturz oder schlechte Leistung",
+          "LZ4 wird nicht unterstützt (Index zu groß), ZSTD oder Ordner verwenden",
           "läuft mit ampr-emu-ng 0.5.1 (jamesst20, ampr-emu-ng Issue #123)"
         ],
         "en": [
@@ -3924,6 +3925,7 @@
           "folder on external USB drive",
           "objects sometimes load late (minor graphical glitches)",
           "with backport patches (9.00/12.00) crash or poor performance",
+          "LZ4 not supported (index too large), use ZSTD or a plain folder",
           "works with ampr-emu-ng 0.5.1 (jamesst20, ampr-emu-ng issue #123)"
         ]
       }

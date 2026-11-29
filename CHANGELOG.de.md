@@ -2,6 +2,14 @@
 
 Neue und geänderte Einträge pro Aktualisierung (neueste zuerst).
 
+## 2026-11-29
+
+**Geändert**
+
+| Spiel | Änderung |
+|---|---|
+| Grand Theft Auto VI | Hinweis ergänzt: LZ4 wird nicht unterstützt (Index zu groß), ZSTD oder Ordner verwenden (Aussage des Entwicklers, ampr-emu-ng Issue #123) |
+
 ## 2026-11-26
 
 **Neu**

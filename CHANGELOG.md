@@ -2,6 +2,14 @@
 
 New and changed entries per update (newest first).
 
+## 2026-11-29
+
+**Changed**
+
+| Game | Change |
+|---|---|
+| Grand Theft Auto VI | Note added: LZ4 not supported (index too large), use ZSTD or a plain folder (developer statement, ampr-emu-ng issue #123) |
+
 ## 2026-11-26
 
 **New**
