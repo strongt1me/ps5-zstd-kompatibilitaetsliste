@@ -15,13 +15,13 @@ Die Liste wird täglich automatisch aktualisiert.
 Was neu ist, steht im [CHANGELOG](CHANGELOG.de.md). In der PDF sind neue und geänderte Spiele mit
 `[NEU]` bzw. `[GEÄNDERT]` markiert und blau hinterlegt.
 
-## Stand: 2026-11-29
+## Stand: 2026-12-03
 
-201 Spiele
+217 Spiele
 
 | Status | Anzahl |
 |---|---|
-| Läuft | 200 |
+| Läuft | 216 |
 | Läuft nicht | 1 |
 | Widersprüchlich | 0 |
 | Unbestätigt | 0 |

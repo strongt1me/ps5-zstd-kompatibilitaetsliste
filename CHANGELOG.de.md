@@ -2,6 +2,35 @@
 
 Neue und geänderte Einträge pro Aktualisierung (neueste zuerst).
 
+## 2026-12-03
+
+**Neu**
+
+| Spiel | PPSA | Region | Status | Format | FW | Tester | Hinweis |
+|---|---|---|---|---|---|---|---|
+| A Plague Tale: Innocence | PPSA02387 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| A Plague Tale: Requiem | PPSA05366 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Aragami 2 | PPSA02491 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Control Ultimate Edition | PPSA01949 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| GYLT | PPSA13526 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Hell is Us | PPSA09259 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Life is Strange: Double Exposure | PPSA16106 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Lollipop Chainsaw RePoP | PPSA21837 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Martha Is Dead | PPSA02006 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| METAL GEAR SOLID Δ: SNAKE EATER | PPSA15304 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Minecraft Legends | PPSA05510 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Monster Truck Championship | PPSA01901 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Mortal Shell: Enhanced Edition | PPSA02868 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Shadow Warrior 3 | PPSA07817 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Stray | PPSA02100 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Tintin Reporter: Cigars of the Pharaoh | PPSA13927 | – | Läuft | ZSTD | 9.60 | carljhonsen317 | exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+
+**Geändert**
+
+| Spiel | Änderung |
+|---|---|
+| WUCHANG: Fallen Feathers | Testberichte: 1 → 2 (neu von carljhonsen317): exFAT-Image; läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+
 ## 2026-11-29
 
 **Geändert**

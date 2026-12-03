@@ -3929,6 +3929,498 @@
           "works with ampr-emu-ng 0.5.1 (jamesst20, ampr-emu-ng issue #123)"
         ]
       }
+    },
+    {
+      "id": "metal-gear-solid-delta-snake-eater-carljhonsen317-fw960",
+      "match": "metal gear solid δ",
+      "title": "METAL GEAR SOLID Δ: SNAKE EATER",
+      "ppsa": [
+        "PPSA15304"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "mortal-shell-enhanced-edition-carljhonsen317-fw960",
+      "match": "mortal shell",
+      "title": "Mortal Shell: Enhanced Edition",
+      "ppsa": [
+        "PPSA02868"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "tintin-reporter-cigars-of-the-pharaoh-carljhonsen317-fw960",
+      "match": "tintin reporter",
+      "title": "Tintin Reporter: Cigars of the Pharaoh",
+      "ppsa": [
+        "PPSA13927"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "stray-carljhonsen317-fw960",
+      "match": "stray",
+      "title": "Stray",
+      "ppsa": [
+        "PPSA02100"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "shadow-warrior-3-carljhonsen317-fw960",
+      "match": "shadow warrior 3",
+      "title": "Shadow Warrior 3",
+      "ppsa": [
+        "PPSA07817"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "monster-truck-championship-carljhonsen317-fw960",
+      "match": "monster truck championship",
+      "title": "Monster Truck Championship",
+      "ppsa": [
+        "PPSA01901"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "minecraft-legends-carljhonsen317-fw960",
+      "match": "minecraft legends",
+      "title": "Minecraft Legends",
+      "ppsa": [
+        "PPSA05510"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "martha-is-dead-carljhonsen317-fw960",
+      "match": "martha is dead",
+      "title": "Martha Is Dead",
+      "ppsa": [
+        "PPSA02006"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "lollipop-chainsaw-repop-carljhonsen317-fw960",
+      "match": "lollipop chainsaw",
+      "title": "Lollipop Chainsaw RePoP",
+      "ppsa": [
+        "PPSA21837"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "life-is-strange-double-exposure-carljhonsen317-fw960",
+      "match": "life is strange: double exposure",
+      "title": "Life is Strange: Double Exposure",
+      "ppsa": [
+        "PPSA16106"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "hell-is-us-carljhonsen317-fw960",
+      "match": "hell is us",
+      "title": "Hell is Us",
+      "ppsa": [
+        "PPSA09259"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "gylt-carljhonsen317-fw960",
+      "match": "gylt",
+      "title": "GYLT",
+      "ppsa": [
+        "PPSA13526"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "control-ultimate-edition-carljhonsen317-fw960",
+      "match": "control ultimate edition",
+      "title": "Control Ultimate Edition",
+      "ppsa": [
+        "PPSA01949"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "aragami-2-carljhonsen317-fw960",
+      "match": "aragami 2",
+      "title": "Aragami 2",
+      "ppsa": [
+        "PPSA02491"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "a-plague-tale-innocence-carljhonsen317-fw960",
+      "match": "a plague tale: innocence",
+      "title": "A Plague Tale: Innocence",
+      "ppsa": [
+        "PPSA02387"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "a-plague-tale-requiem-carljhonsen317-fw960",
+      "match": "a plague tale: requiem",
+      "title": "A Plague Tale: Requiem",
+      "ppsa": [
+        "PPSA05366"
+      ],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
+    },
+    {
+      "id": "wuchang-fallen-feathers-carljhonsen317-fw960",
+      "extra_for": "wuchang-fallen-feathers",
+      "match": "",
+      "title": "",
+      "ppsa": [],
+      "regions": [],
+      "results": [
+        "pass"
+      ],
+      "formats": [
+        "ZSTD"
+      ],
+      "testers": [
+        "carljhonsen317"
+      ],
+      "firmware": "9.60",
+      "notes": {
+        "de": [
+          "exFAT-Image",
+          "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ],
+        "en": [
+          "exFAT image",
+          "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+        ]
+      }
     }
   ]
 }

@@ -2,6 +2,35 @@
 
 New and changed entries per update (newest first).
 
+## 2026-12-03
+
+**New**
+
+| Game | PPSA | Region | Status | Format | FW | Tester | Note |
+|---|---|---|---|---|---|---|---|
+| A Plague Tale: Innocence | PPSA02387 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| A Plague Tale: Requiem | PPSA05366 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Aragami 2 | PPSA02491 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Control Ultimate Edition | PPSA01949 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| GYLT | PPSA13526 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Hell is Us | PPSA09259 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Life is Strange: Double Exposure | PPSA16106 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Lollipop Chainsaw RePoP | PPSA21837 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Martha Is Dead | PPSA02006 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| METAL GEAR SOLID Δ: SNAKE EATER | PPSA15304 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Minecraft Legends | PPSA05510 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Monster Truck Championship | PPSA01901 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Mortal Shell: Enhanced Edition | PPSA02868 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Shadow Warrior 3 | PPSA07817 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Stray | PPSA02100 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+| Tintin Reporter: Cigars of the Pharaoh | PPSA13927 | – | Works | ZSTD | 9.60 | carljhonsen317 | exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+
+**Changed**
+
+| Game | Change |
+|---|---|
+| WUCHANG: Fallen Feathers | Test reports: 1 → 2 (new from carljhonsen317): exFAT image; works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60) |
+
 ## 2026-11-29
 
 **Changed**

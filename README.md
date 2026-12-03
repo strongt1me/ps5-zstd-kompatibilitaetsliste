@@ -15,13 +15,13 @@ The list is updated automatically every day.
 See the [CHANGELOG](CHANGELOG.md) for what is new. In the PDF, new and changed games are marked
 `[NEW]` / `[CHANGED]` and highlighted in blue.
 
-## Status: 2026-11-29
+## Status: 2026-12-03
 
-201 games
+217 games
 
 | Status | Count |
 |---|---|
-| Works | 200 |
+| Works | 216 |
 | Does not run | 1 |
 | Conflicting | 0 |
 | Unconfirmed | 0 |
