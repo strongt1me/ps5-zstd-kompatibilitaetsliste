@@ -2,6 +2,16 @@
 
 New and changed entries per update (newest first).
 
+## 2026-12-14
+
+**New**
+
+| Game | PPSA | Region | Status | Format | FW | Tester | Note |
+|---|---|---|---|---|---|---|---|
+| 7 Days to Die - Console Edition | PPSA16645 | – | Works | ZSTD | 13.60 | betelopson | ffpfs image; works with ampr-emu-ng 0.3.0 (betelopson, ampr-emu-ng issue #26) |
+| Mortal Kombat 1 | PPSA07570 | – | Works | ZSTD | 13.60 | tnnuy23-dot | works with ampr-emu-ng 0.3.3 (tnnuy23-dot, ampr-emu-ng issue #40) |
+| Sackboy: A Big Adventure | PPSA01288 | – | Works | ZSTD | 13.60 | tnnuy23-dot | works with ampr-emu-ng 0.3.3 (tnnuy23-dot, ampr-emu-ng issue #40) |
+
 ## 2026-12-03
 
 **New**

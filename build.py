@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Baut die PS5-ZSTD-Kompatibilitaetsliste (PDF, CHANGELOG, README) aus der Quell-Datenbank.
+"""Baut die PS5-ZSTD-Kompatibilitaetsliste (PDF, CHANGELOG, README).
 
-Quelle: https://theweil.github.io/PS5-ZSTD-Compatibility/ (CC BY 4.0)
+Daten: data/base.json   eingefrorener Stand (Herkunft u. a. PS5 ZSTD Compatibility Database
+                        von Theweil, CC BY 4.0, seit Dezember 2026 offline)
+       data/manual.json neue Spiele und weitere Testberichte seit dem Einfrieren
 Aufruf:  python build.py            -> baut alles, schreibt state.json/CHANGELOG/README/PDF
          python build.py --dry-run  -> nur Ausgabe der Aenderungen, nichts schreiben
 Exit-Code 0 immer; Datei .changed wird angelegt, wenn es Aenderungen gab.
 """
-import json, re, sys, urllib.request
+import json, sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-BASE = "https://theweil.github.io/PS5-ZSTD-Compatibility"
 PDF_NAME = "PS5-ZSTD-LZ4-Kompatibilitaetsliste.pdf"
 PDF_NAME_EN = "PS5-ZSTD-LZ4-Compatibility-List.pdf"
 DRY = "--dry-run" in sys.argv
@@ -21,96 +22,36 @@ STATUS_DE = {"ok": "Läuft", "fail": "Läuft nicht", "mixed": "Widersprüchlich"
 STATUS_EN = {"ok": "Works", "fail": "Does not run", "mixed": "Conflicting", "unknown": "Unconfirmed"}
 UI = {
     "de": {"title": "PS5 ZSTD &amp; LZ4 Kompatibilitätsliste", "meta": "Stand", "games": "Spiele", "status": STATUS_DE,
-           "src": "Quelle: PS5 ZSTD Compatibility Database (theweil.github.io/PS5-ZSTD-Compatibility), Lizenz CC BY 4.0. Hinweise aus dem Chinesischen übersetzt; Tester-Nicknames im Original. FW = PS5-Firmware des Tests; * = nur für einen Teil der Berichte bekannt, – = unbekannt.",
+           "src": "Datenbasis: PS5 ZSTD Compatibility Database von Theweil (CC BY 4.0, seit Dezember 2026 offline), übersetzt und ergänzt um eigene Testberichte. Tester-Nicknames im Original. FW = PS5-Firmware des Tests; * = nur für einen Teil der Berichte bekannt, – = unbekannt.",
            "since": "Seit der letzten Aktualisierung:", "new": "neu", "chg": "geändert", "blue": "blau hinterlegt",
-           "mnew": "NEU", "mchg": "GEÄNDERT", "page": "Seite", "tested": "getestet am", "date": "%d.%m.%Y",
+           "mnew": "NEU", "mchg": "GEÄNDERT", "page": "Seite", "date": "%d.%m.%Y",
            "cols": ("Nr.", "Spiel", "PPSA", "Region", "Status", "Format", "FW", "Tester", "Hinweise")},
     "en": {"title": "PS5 ZSTD &amp; LZ4 Compatibility List", "meta": "As of", "games": "games", "status": STATUS_EN,
-           "src": "Source: PS5 ZSTD Compatibility Database (theweil.github.io/PS5-ZSTD-Compatibility), licence CC BY 4.0. Notes translated from Chinese; tester nicknames as in the original. FW = PS5 firmware of the test; * = known for only some of the reports, – = unknown.",
+           "src": "Based on the PS5 ZSTD Compatibility Database by Theweil (CC BY 4.0, offline since December 2026), translated and extended with further test reports. Tester nicknames as in the original. FW = PS5 firmware of the test; * = known for only some of the reports, – = unknown.",
            "since": "Since the last update:", "new": "new", "chg": "changed", "blue": "highlighted in blue",
-           "mnew": "NEW", "mchg": "CHANGED", "page": "Page", "tested": "tested on", "date": "%Y-%m-%d",
+           "mnew": "NEW", "mchg": "CHANGED", "page": "Page", "date": "%Y-%m-%d",
            "cols": ("No.", "Game", "PPSA", "Region", "Status", "Format", "FW", "Tester", "Notes")},
 }
 STATUS_ORDER = ["ok", "fail", "mixed", "unknown"]
 # PS5-Firmware je Tester (laut Angabe des Betreibers); gilt fuer alle manuell erfassten Berichte des Testers
 TESTER_FW = {"muxi": "4.03", "carljhonsen317": "11.00", "Pepe0815": "12.00"}
-TITLE_OVERRIDES = {"unidentified-p-030": "Resonance: A Plague Tale Legacy"}
-CJK = re.compile(r"[　-鿿＀-￯]")
-
-
-def fetch(name):
-    with urllib.request.urlopen(f"{BASE}/data/{name}", timeout=60) as r:
-        return json.load(r)
 
 
 def load_json(path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
 
-def translate(note, tr):
-    """Chinesische Hinweise nach Deutsch; rein chinesische Namensanmerkungen entfallen."""
-    if not note:
-        return None
-    if note in tr:
-        return tr[note] or None
-    m = re.fullmatch(r"([\d.]+)(?: / (\d+)G)?(?:（(.+)）)?", note)
-    if m:
-        v, size, who = m.groups()
-        return f"Version {v}" + (f" / {size} GB" if size else "") + (f" ({who})" if who else "")
-    if CJK.search(note):
-        print(f"WARNUNG: Hinweis nicht übersetzt, wird ausgelassen: {note!r}", file=sys.stderr)
-        return None
-    return note
-
-
 def build_games(lang="de"):
-    games = fetch("games.json")["games"]
-    tests = fetch("tests.json")["tests"]
-    tr = load_json(ROOT / "data" / ("translations.json" if lang == "de" else "translations_en.json"), {})
+    base = load_json(ROOT / "data" / "base.json", {"games": []})["games"]
     manual = load_json(ROOT / "data" / "manual.json", {"games": []})["games"]
 
-    rows = {}
-    for g in games:
-        title = TITLE_OVERRIDES.get(g["id"]) or g["title_en"] or g["title_original"]
-        rows[g["id"]] = {"id": g["id"], "title": title, "ppsa": [], "regions": [], "results": [],
-                         "formats": [], "testers": [], "notes": [], "fw": []}
-    for t in tests:
-        r = rows.get(t["game_id"])
-        if not r:
-            continue
-        for p in t.get("ppsa_all") or ([t["ppsa"]] if t.get("ppsa") else []):
-            if p not in r["ppsa"]:
-                r["ppsa"].append(p)
-        for x in t.get("regions") or ([t["region"]] if t.get("region") else []):
-            if x.upper() != "UNKNOWN" and x not in r["regions"]:
-                r["regions"].append(x)
-        r["results"].append(t["result"])
-        if t.get("ps5_firmware"):
-            for tn in (t.get("tester") or ["–"]):
-                if (str(t["ps5_firmware"]), tn) not in r["fw"]:
-                    r["fw"].append((str(t["ps5_firmware"]), tn))
-        fmt = (t.get("compression") or "unknown").upper()
-        if fmt != "UNKNOWN" and fmt not in r["formats"]:
-            r["formats"].append(fmt)
-        for x in t.get("tester") or []:
-            if x not in r["testers"]:
-                r["testers"].append(x)
-        for k in ("notes", "symptom"):
-            n = translate(t.get(k), tr)
-            if n and not any(n in x or x in n for x in r["notes"]):
-                r["notes"].append(n)
-        if t.get("game_version") and not any(f"Version {t['game_version']}" in n or t["game_version"] in n for n in r["notes"]):
-            r["notes"].append(f"Version {t['game_version']}")
-        if t.get("runtime_version"):
-            r["notes"].append(f"Runtime {t['runtime_version']}")
-        if t.get("tested_at"):
-            r["notes"].append(f"{UI[lang]['tested']} {datetime.fromisoformat(t['tested_at']).strftime(UI[lang]['date'])}")
+    rows = {g["id"]: {**g, "notes": list(g["notes"][lang]), "fw": [tuple(x) for x in g["fw"]]} for g in base}
 
-    # eigene, manuell gepflegte Eintraege (falls die Quelle sie noch nicht hat)
+    # eigene, manuell gepflegte Eintraege (neu seit dem Einfrieren)
     have = " ".join(r["title"].lower() for r in rows.values())
     for m in manual:
         notes = m["notes"][lang] if isinstance(m["notes"], dict) else m["notes"]
-        if m.get("extra_for"):  # zusaetzlicher Testbericht zu einem Spiel, das die Quelle schon fuehrt
+        if m.get("extra_for"):  # zusaetzlicher Testbericht zu einem Spiel, das schon in der Liste steht
             r = rows.get(m["extra_for"])
             if r is None:
                 continue
@@ -292,7 +233,7 @@ README_DE = """![PS5 ZSTD & LZ4 Kompatibilitätsliste](banner-de.png)
 [English](README.md) | **Deutsch**
 
 Deutsche Übersicht, welche PS5-Spiele als ZSTD- oder LZ4-komprimiertes Backup (z. B. `.ffpfsc, .exFAT, .ffpkg, usw.`) laufen.
-Die Liste wird täglich automatisch aktualisiert.
+Die Liste wird laufend mit neuen Testberichten ergänzt.
 
 ## Download
 
@@ -337,8 +278,7 @@ in Echtzeit. Die Liste zeigt, welche Spiele in dieser komprimierten Form tatsäc
 ## Hinweis zur Firmware (Spalte „FW“)
 
 Die Spalte „FW“ nennt die PS5-Firmware, mit der getestet wurde. Bei den Berichten von muxi ist das 4.03, bei den
-Berichten von carljhonsen317 11.00 (Angabe der Tester). Ein Stern (*) heißt: nur für einen Teil der Berichte des Spiels bekannt. Die Quelldatenbank nennt die Firmware nur selten; ein „–“
-heißt, dass sie nicht bekannt ist.
+Berichten von carljhonsen317 11.00 (Angabe der Tester). Ein Stern (*) heißt: nur für einen Teil der Berichte des Spiels bekannt. Ein „–“ heißt, dass sie nicht bekannt ist.
 
 ## Hinweis zu den Tests von muxi
 
@@ -347,11 +287,12 @@ ist aber erwähnenswert.
 
 ## Quelle und Lizenz
 
-Daten: [PS5 ZSTD Compatibility Database](https://theweil.github.io/PS5-ZSTD-Compatibility/)
-([GitHub](https://github.com/Theweil/PS5-ZSTD-Compatibility)), Lizenz CC BY 4.0. Hinweise wurden aus dem
-Chinesischen übersetzt; Tester-Nicknames stehen im Original. Eigene Ergänzungen stehen in
-`data/manual.json` (z. B. Gothic 1 Remake, Test von muxi), bis die Quelle sie führt.
-Chinesische Hinweise, die noch keine Übersetzung in `data/translations.json` haben, werden ausgelassen.
+Grundlage ist die PS5 ZSTD Compatibility Database von Theweil (Lizenz
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Die Seite ist seit Dezember 2026 offline; ihr letzter hier
+übernommener Stand liegt in `data/base.json`. Gegenüber dem Original wurden die Hinweise aus dem Chinesischen
+übersetzt, Einträge zusammengefasst und eigene Testberichte ergänzt. Neue Berichte stehen in `data/manual.json`.
+Sie stammen von Testern der Liste und aus den Issues von
+[ampr-emu-ng](https://github.com/quer3q/ampr-emu-ng/issues). Tester-Nicknames stehen im Original.
 
 Gebaut mit `python build.py` (benötigt `reportlab`).
 """
@@ -364,7 +305,7 @@ README_EN = """![PS5 ZSTD & LZ4 Compatibility List](banner-en.png)
 **English** | [Deutsch](README.de.md)
 
 Overview of which PS5 games run as ZSTD- or LZ4-compressed backups (e.g. `.ffpfsc, .exFAT, .ffpkg`).
-The list is updated automatically every day.
+The list is extended as new test reports come in.
 
 ## Download
 
@@ -407,7 +348,7 @@ actually run in this compressed form. The "Format" column states which algorithm
 ## Note on firmware (column "FW")
 
 The "FW" column shows the PS5 firmware used for the test. For muxi's reports this is 4.03, for carljhonsen317's
-reports 11.00 (as stated by the testers). An asterisk (*) means it is known for only some of the game's reports. The source database rarely lists the firmware; a "–" means it is unknown.
+reports 11.00 (as stated by the testers). An asterisk (*) means it is known for only some of the game's reports. A "–" means it is unknown.
 
 ## Note on muxi's tests
 
@@ -415,11 +356,12 @@ muxi packs all titles as exFAT images. This should not matter for whether a titl
 
 ## Source and licence
 
-Data: [PS5 ZSTD Compatibility Database](https://theweil.github.io/PS5-ZSTD-Compatibility/)
-([GitHub](https://github.com/Theweil/PS5-ZSTD-Compatibility)), licence CC BY 4.0. Notes were translated from
-Chinese; tester nicknames are as in the original. Own additions are in `data/manual.json` (e.g. Gothic 1 Remake,
-tested by muxi) until the source lists them. Chinese notes without a translation in `data/translations_en.json`
-are omitted.
+Based on the PS5 ZSTD Compatibility Database by Theweil (licence
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The site has been offline since December 2026; the last
+state taken over is in `data/base.json`. Compared with the original, notes were translated from Chinese, entries were
+merged and own test reports were added. New reports are in `data/manual.json`. They come from testers of this list
+and from the [ampr-emu-ng](https://github.com/quer3q/ampr-emu-ng/issues) issues. Tester nicknames are as in the
+original.
 
 Built with `python build.py` (requires `reportlab`).
 """
@@ -469,7 +411,7 @@ def write_banner(games, date, lang="de"):
             fs -= 1
         d.text((x + 20, 412), label, font=font(fs, False), fill=(210, 220, 235))
         x += bw + gap
-    d.text((70, 462), (f"Stand: {date} · täglich aktualisiert · Deutsch & English" if lang == "de" else f"As of: {date} · updated daily · Deutsch & English"), font=font(20, False), fill=(150, 170, 200))
+    d.text((70, 462), (f"Stand: {date} · Deutsch & English" if lang == "de" else f"As of: {date} · Deutsch & English"), font=font(20, False), fill=(150, 170, 200))
     img.save(BANNER if lang == "de" else BANNER_EN)
 
 

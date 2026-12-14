@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-14",
  "games": [
   {
    "id": "007-first-light",
@@ -23,6 +23,18 @@
    "tester": "carljhonsen317",
    "firmware": "11.00",
    "notes": "exFAT-Image; läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)",
+   "tests": 1
+  },
+  {
+   "id": "7-days-to-die-console-edition-betelopson",
+   "title": "7 Days to Die - Console Edition",
+   "ppsa": "PPSA16645",
+   "region": "–",
+   "status": "ok",
+   "format": "ZSTD",
+   "tester": "betelopson",
+   "firmware": "13.60",
+   "notes": "ffpfs-Image; läuft mit ampr-emu-ng 0.3.0 (betelopson, ampr-emu-ng Issue #26)",
    "tests": 1
   },
   {
@@ -1550,6 +1562,18 @@
    "tests": 1
   },
   {
+   "id": "mortal-kombat-1-tnnuy23-dot",
+   "title": "Mortal Kombat 1",
+   "ppsa": "PPSA07570",
+   "region": "–",
+   "status": "ok",
+   "format": "ZSTD",
+   "tester": "tnnuy23-dot",
+   "firmware": "13.60",
+   "notes": "läuft mit ampr-emu-ng 0.3.3 (tnnuy23-dot, ampr-emu-ng Issue #40)",
+   "tests": 1
+  },
+  {
    "id": "mortal-shell-enhanced-edition-carljhonsen317-fw960",
    "title": "Mortal Shell: Enhanced Edition",
    "ppsa": "PPSA02868",
@@ -1872,6 +1896,18 @@
    "firmware": "11.00*",
    "notes": "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)",
    "tests": 2
+  },
+  {
+   "id": "sackboy-a-big-adventure-tnnuy23-dot",
+   "title": "Sackboy: A Big Adventure",
+   "ppsa": "PPSA01288",
+   "region": "–",
+   "status": "ok",
+   "format": "ZSTD",
+   "tester": "tnnuy23-dot",
+   "firmware": "13.60",
+   "notes": "läuft mit ampr-emu-ng 0.3.3 (tnnuy23-dot, ampr-emu-ng Issue #40)",
+   "tests": 1
   },
   {
    "id": "saros",
@@ -2629,6 +2665,18 @@
    "tester": "carljhonsen317",
    "firmware": "11.00",
    "notes": "exFAT image; works with ampr-emu-ng 0.4.1 (carljhonsen317)",
+   "tests": 1
+  },
+  {
+   "id": "7-days-to-die-console-edition-betelopson",
+   "title": "7 Days to Die - Console Edition",
+   "ppsa": "PPSA16645",
+   "region": "–",
+   "status": "ok",
+   "format": "ZSTD",
+   "tester": "betelopson",
+   "firmware": "13.60",
+   "notes": "ffpfs image; works with ampr-emu-ng 0.3.0 (betelopson, ampr-emu-ng issue #26)",
    "tests": 1
   },
   {
@@ -4156,6 +4204,18 @@
    "tests": 1
   },
   {
+   "id": "mortal-kombat-1-tnnuy23-dot",
+   "title": "Mortal Kombat 1",
+   "ppsa": "PPSA07570",
+   "region": "–",
+   "status": "ok",
+   "format": "ZSTD",
+   "tester": "tnnuy23-dot",
+   "firmware": "13.60",
+   "notes": "works with ampr-emu-ng 0.3.3 (tnnuy23-dot, ampr-emu-ng issue #40)",
+   "tests": 1
+  },
+  {
    "id": "mortal-shell-enhanced-edition-carljhonsen317-fw960",
    "title": "Mortal Shell: Enhanced Edition",
    "ppsa": "PPSA02868",
@@ -4478,6 +4538,18 @@
    "firmware": "11.00*",
    "notes": "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)",
    "tests": 2
+  },
+  {
+   "id": "sackboy-a-big-adventure-tnnuy23-dot",
+   "title": "Sackboy: A Big Adventure",
+   "ppsa": "PPSA01288",
+   "region": "–",
+   "status": "ok",
+   "format": "ZSTD",
+   "tester": "tnnuy23-dot",
+   "firmware": "13.60",
+   "notes": "works with ampr-emu-ng 0.3.3 (tnnuy23-dot, ampr-emu-ng issue #40)",
+   "tests": 1
   },
   {
    "id": "saros",

@@ -1,0 +1,6842 @@
+{
+ "source": "PS5 ZSTD Compatibility Database by Theweil (CC BY 4.0), offline since December 2026",
+ "frozen": "2026-12-03",
+ "games": [
+  {
+   "id": "007-first-light",
+   "title": "007 First Light",
+   "ppsa": [
+    "PPSA11386"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "fdong"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.018 / 50 GB"
+    ],
+    "en": [
+     "Version 01.018 / 50 GB"
+    ]
+   }
+  },
+  {
+   "id": "1348-ex-voto-carljhonsen317",
+   "title": "1348 Ex Voto",
+   "ppsa": [
+    "PPSA24249"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "a-plague-tale-innocence-carljhonsen317-fw960",
+   "title": "A Plague Tale: Innocence",
+   "ppsa": [
+    "PPSA02387"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "a-plague-tale-requiem-carljhonsen317-fw960",
+   "title": "A Plague Tale: Requiem",
+   "ppsa": [
+    "PPSA05366"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "absolum",
+   "title": "Absolum",
+   "ppsa": [
+    "PPSA30856"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "ac4-black-flag-resynced",
+   "title": "AC IV Black Flag: Resynced",
+   "ppsa": [
+    "PPSA28183"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "bmoon"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "ace-combat-8-wings-of-theve",
+   "title": "ACE COMBAT 8: Wings of Theve",
+   "ppsa": [
+    "PPSA24913"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "bmoon",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "bmoon"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "achilles-legends-untold",
+   "title": "Achilles: Legends Untold",
+   "ppsa": [
+    "PPSA16626"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "achilles-survivor",
+   "title": "Achilles: Survivor",
+   "ppsa": [
+    "PPSA30454"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "aiwo1986",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "aiwo1986"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "carljhonsen317: läuft (exFAT-Image, ampr-emu-ng 0.3.5)"
+    ],
+    "en": [
+     "carljhonsen317: works (exFAT image, ampr-emu-ng 0.3.5)"
+    ]
+   }
+  },
+  {
+   "id": "ai-limit",
+   "title": "AI LIMIT",
+   "ppsa": [
+    "PPSA27366"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "Mrfireos"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.000.025",
+     "läuft mit ampr-emu-ng v0.3.3 (Quelle: Issue #41, 09.11.2026)"
+    ],
+    "en": [
+     "Version 01.000.025",
+     "works with ampr-emu-ng v0.3.3 (source: issue #41, 2026-11-09)"
+    ]
+   }
+  },
+  {
+   "id": "animal-well",
+   "title": "Animal Well",
+   "ppsa": [
+    "PPSA22520"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zo"
+   ],
+   "fw": [
+    [
+     "12.20",
+     "zo"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v1.000.011",
+     "getestet am 08.11.2026"
+    ],
+    "en": [
+     "Version v1.000.011",
+     "tested on 2026-11-08"
+    ]
+   }
+  },
+  {
+   "id": "anno-117-pax-romana",
+   "title": "Anno 117 Pax Romana",
+   "ppsa": [
+    "PPSA23559"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v02.100.000",
+     "Backport 4.xx",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version v02.100.000",
+     "Backport 4.xx",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "aragami-2-carljhonsen317-fw960",
+   "title": "Aragami 2",
+   "ppsa": [
+    "PPSA02491"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "assassins-creed-shadows",
+   "title": "Assassin's Creed Shadows",
+   "ppsa": [
+    "PPSA20397"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "asterix-obelix-xxl-2",
+   "title": "Asterix & Obelix XXL 2",
+   "ppsa": [
+    "PPSA08164"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "Version 01.001.000",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "Version 01.001.000",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "asterix-obelix-xxl-3-the-crystal-menhir",
+   "title": "Asterix & Obelix XXL 3: The Crystal Menhir",
+   "ppsa": [
+    "PPSA07498"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "asterix-obelix-xxl-romastered",
+   "title": "Asterix & Obelix XXL: Romastered",
+   "ppsa": [
+    "PPSA08162"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "asterix-obelix-xxxl-the-ram-from-hibernia",
+   "title": "Asterix & Obelix XXXL: The Ram From Hibernia",
+   "ppsa": [
+    "PPSA08448"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "asterix-obelix-babylon-mission",
+   "title": "Asterix & Obelix: Babylon Mission",
+   "ppsa": [
+    "PPSA30490"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "asterix-obelix-heroes",
+   "title": "Asterix & Obelix: Heroes",
+   "ppsa": [
+    "PPSA16709"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "Version 01.000",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "Version 01.000",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "asterix-obelix-slap-them-all",
+   "title": "Asterix & Obelix: Slap Them All!",
+   "ppsa": [
+    "PPSA08576"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "asterix-obelix-slap-them-all-2",
+   "title": "Asterix & Obelix: Slap Them All! 2",
+   "ppsa": [
+    "PPSA16746"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "astro-bot",
+   "title": "ASTRO BOT",
+   "ppsa": [
+    "PPSA21567",
+    "PPSA21564"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "LZ4",
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715",
+    "nisec_eric",
+    "jamesst20",
+    "Akaguiri",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "hmh715"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Auch in der Problemtabelle erfasst (hängt am Logo, widersprüchliche Ergebnisse)",
+     "GitHub-Issue wird verfolgt",
+     "jemand konvertierte erfolgreich mit 0.5.2, aber mit über 40000 kleinen Dateien",
+     "widerspricht P-054 (hmh715: LZ4 läuft)",
+     "Hängt am Logo",
+     "v01.019: läuft mit ampr-emu-ng v0.3.4 (Thread-Probleme behoben",
+     "Quelle: Issue #17, 11.11.2026)",
+     "carljhonsen317: läuft, etwa 10 Minuten gespielt (ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "Also listed in the problem table (hangs at logo, conflicting results)",
+     "GitHub issue being tracked",
+     "someone converted successfully with 0.5.2 but with over 40000 small files",
+     "contradicts P-054 (hmh715: LZ4 works)",
+     "Hangs at logo",
+     "v01.019: works with ampr-emu-ng v0.3.4 (thread problems fixed",
+     "source: issue #17, 2026-11-11)",
+     "carljhonsen317: works, played about 10 minutes (ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "avowed",
+   "title": "Avowed",
+   "ppsa": [
+    "PPSA26136"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v02.001.000",
+     "Backport 4.xx",
+     "gepackt mit ampr-emu-ng 0.3.4",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version v02.001.000",
+     "Backport 4.xx",
+     "packed with ampr-emu-ng 0.3.4",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "bionic-bay",
+   "title": "Bionic Bay",
+   "ppsa": [
+    "PPSA23767"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "aiwo1986"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "black-myth-wukong",
+   "title": "Black Myth: Wukong",
+   "ppsa": [
+    "PPSA23226"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "快上楼",
+    "hmh715",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "快上楼"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "bloodrayne-2-revamped",
+   "title": "BloodRayne 2: ReVamped",
+   "ppsa": [
+    "PPSA05975"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "castlevania-belmonts-curse",
+   "title": "Castlevania: Belmont's Curse",
+   "ppsa": [
+    "PPSA35399"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zgp_110"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "clair-obscur-expedition-33",
+   "title": "Clair Obscur: Expedition 33",
+   "ppsa": [
+    "PPSA17599"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "rjwnjc"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "The Game Awards 2025: Spiel des Jahres",
+     "Nummer aus einer einzelnen Quelle (Feilong Pocket)"
+    ],
+    "en": [
+     "The Game Awards 2025: Game of the Year",
+     "ID from a single source (Feilong Pocket)"
+    ]
+   }
+  },
+  {
+   "id": "clive-n-wrench-blue-dragon",
+   "title": "Clive 'N' Wrench",
+   "ppsa": [
+    "PPSA07451"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "blue_dragon"
+   ],
+   "fw": [
+    [
+     "11.60",
+     "blue_dragon"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (blue_dragon, FW 11.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (blue_dragon, FW 11.60)"
+    ]
+   }
+  },
+  {
+   "id": "cod-black-ops-cold-war",
+   "title": "COD: Black Ops Cold War",
+   "ppsa": [
+    "PPSA02053"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "cod-modern-warfare-2",
+   "title": "COD: Modern Warfare 2",
+   "ppsa": [
+    "PPSA23015"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "cod-modern-warfare-3",
+   "title": "COD: Modern Warfare 3",
+   "ppsa": [
+    "PPSA24266"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "contra-operation-galuga",
+   "title": "Contra: Operation Galuga",
+   "ppsa": [
+    "PPSA15368"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "control-ultimate-edition-carljhonsen317-fw960",
+   "title": "Control Ultimate Edition",
+   "ppsa": [
+    "PPSA01949"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "control-resonant",
+   "title": "CONTROL: Resonant",
+   "ppsa": [
+    "PPSA34547"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "热心群友"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "crash-bandicoot-4-it-s-about-time",
+   "title": "Crash Bandicoot 4: It's About Time",
+   "ppsa": [
+    "PPSA02433"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5 (Anzeige zeigt beim Tester noch 0.3.3)"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5 (the tester's display still shows 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "crimson-desert",
+   "title": "Crimson Desert",
+   "ppsa": [
+    "PPSA25286"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric",
+    "lautaronf",
+    "RedCowboy85",
+    "marczito"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Schwarzbild",
+     "v01.000.568: läuft mit ampr-emu-ng v0.3.5 (Start-Hänger mit v0.3.4, Speicherstände mit v0.3.5 behoben",
+     "Quelle: Issue #13, 11.11.2026)"
+    ],
+    "en": [
+     "Black screen",
+     "v01.000.568: works with ampr-emu-ng v0.3.5 (launch hang fixed in v0.3.4, saves fixed in v0.3.5",
+     "source: issue #13, 2026-11-11)"
+    ]
+   }
+  },
+  {
+   "id": "darksiders-2-deathinitive-edition-carljhonsen317-fw960",
+   "title": "Darksiders 2 Deathinitive Edition",
+   "ppsa": [
+    "PPSA23806"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "darksiders-warmastered-edition",
+   "title": "Darksiders Warmastered Edition",
+   "ppsa": [
+    "PPSA31977"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "darwins-paradox-carljhonsen317",
+   "title": "Darwin's Paradox",
+   "ppsa": [
+    "PPSA28608"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "days-gone-remastered",
+   "title": "Days Gone Remastered",
+   "ppsa": [
+    "PPSA28180"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "axotk1k1"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version v1.036.178",
+     "läuft mit dem Fix aus ampr-emu-ng v0.3.1 (Hänger am Ladebildschirm behoben",
+     "Quelle: Issue #9, 05.11.2026)"
+    ],
+    "en": [
+     "Version v1.036.178",
+     "works with the fix from ampr-emu-ng v0.3.1 (loading screen hang fixed",
+     "source: issue #9, 2026-11-05)"
+    ]
+   }
+  },
+  {
+   "id": "death-stranding-2",
+   "title": "Death Stranding 2",
+   "ppsa": [
+    "PPSA02015"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.013 / 96 GB"
+    ],
+    "en": [
+     "Version 01.013 / 96 GB"
+    ]
+   }
+  },
+  {
+   "id": "demon-slayer-hinokami-chronicles-fecent",
+   "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+   "ppsa": [
+    "PPSA03457"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "fecent"
+   ],
+   "fw": [
+    [
+     "12.00",
+     "fecent"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v01.008.003 (fecent)",
+     "behoben in ampr-emu-ng v0.5.0 (Issue #105)",
+     "getestet mit Testbuild 50a591",
+     "Ordner-Install"
+    ],
+    "en": [
+     "Version v01.008.003 (fecent)",
+     "fixed in ampr-emu-ng v0.5.0 (issue #105)",
+     "tested with test build 50a591",
+     "folder install"
+    ]
+   }
+  },
+  {
+   "id": "demons-souls-remake",
+   "title": "Demon's Souls",
+   "ppsa": [
+    "PPSA01340"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "www14213"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Asien-SKU HP9000-PPSA01340"
+    ],
+    "en": [
+     "Asia SKU HP9000-PPSA01340"
+    ]
+   }
+  },
+  {
+   "id": "dirt-5",
+   "title": "DIRT 5",
+   "ppsa": [
+    "PPSA01551",
+    "PPSA01552"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "yttx1228",
+    "Pepe0815"
+   ],
+   "fw": [
+    [
+     "12.00",
+     "yttx1228"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 06.004.00 (Pepe0815, PPSA01552)",
+     "läuft mit ampr-emu-ng 0.4.1 (Pepe0815)",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 06.004.00 (Pepe0815, PPSA01552)",
+     "works with ampr-emu-ng 0.4.1 (Pepe0815)",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "doa-xtreme-venus-vacation-prism",
+   "title": "DOA Xtreme Venus Vacation PRISM",
+   "ppsa": [
+    "PPSA25411"
+   ],
+   "regions": [
+    "JP"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "q751733367q"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "JP-ID (Koei, offiziell mit Chinesisch)",
+     "HK-ID nicht verifiziert"
+    ],
+    "en": [
+     "JP ID (Koei, official Chinese)",
+     "HK ID not verified"
+    ]
+   }
+  },
+  {
+   "id": "dragon-ball-z-kakarot",
+   "title": "Dragon Ball Z: Kakarot",
+   "ppsa": [
+    "PPSA08084"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "dragon-ball-fighterz",
+   "title": "Dragon Ball: FighterZ",
+   "ppsa": [
+    "PPSA09790"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "dragon-ball-sparking-zero",
+   "title": "Dragon Ball: Sparking! Zero",
+   "ppsa": [
+    "PPSA15210"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "dragon-ball-xenoverse-2",
+   "title": "Dragon Ball: Xenoverse 2",
+   "ppsa": [
+    "PPSA08587"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "dragon-quest-vii-reimagined",
+   "title": "Dragon Quest VII Reimagined",
+   "ppsa": [
+    "PPSA17942"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "fail"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "iMr_PrO_GaMeR"
+   ],
+   "fw": [
+    [
+     "13.60",
+     "iMr_PrO_GaMeR"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Absturz beim Start",
+     "Version 01.001",
+     "Runtime 0.3.2",
+     "getestet am 08.11.2026"
+    ],
+    "en": [
+     "Crash on launch",
+     "Version 01.001",
+     "Runtime 0.3.2",
+     "tested on 2026-11-08"
+    ]
+   }
+  },
+  {
+   "id": "dying-light-2-stay-human",
+   "title": "Dying Light 2 Stay Human",
+   "ppsa": [
+    "PPSA02261"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "mukecool"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "0.3.2: Fehler beim Downkonvertieren",
+     "mit ampr-emu-ng 0.3.3 läuft es (erster Erfolg mit 0.3.3)"
+    ],
+    "en": [
+     "0.3.2: error while down-converting",
+     "runs with ampr-emu-ng 0.3.3 (first success with 0.3.3)"
+    ]
+   }
+  },
+  {
+   "id": "ea-sports-fc-27",
+   "title": "EA SPORTS FC 27",
+   "ppsa": [
+    "PPSA34015"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "reddit",
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "efootball",
+   "title": "eFootball",
+   "ppsa": [
+    "PPSA03071"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Kostenlose Live-Version"
+    ],
+    "en": [
+     "Free live version"
+    ]
+   }
+  },
+  {
+   "id": "elden-ring",
+   "title": "Elden Ring",
+   "ppsa": [
+    "PPSA04608"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "fdong"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.018.001 / 90 GB"
+    ],
+    "en": [
+     "Version 01.018.001 / 90 GB"
+    ]
+   }
+  },
+  {
+   "id": "elden-ring-nightreign-muxi",
+   "title": "Elden Ring: Nightreign Deluxe Edition",
+   "ppsa": [
+    "PPSA25381"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.003.002 (muxi)",
+     "Backport 4.xx (muxi)",
+     "läuft mit ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 01.003.002 (muxi)",
+     "Backport 4.xx (muxi)",
+     "works with ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "enotria-the-last-song",
+   "title": "Enotria: The Last Song (Deluxe Edition)",
+   "ppsa": [
+    "PPSA20515"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "eriksholm-the-stolen-dream-carljhonsen317-fw960",
+   "title": "Eriksholm: The Stolen Dream",
+   "ppsa": [
+    "PPSA20548"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "fatal-frame-ii-crimson-butterfly-remake",
+   "title": "Fatal Frame II: Crimson Butterfly Remake",
+   "ppsa": [
+    "PPSA32803"
+   ],
+   "regions": [
+    "AS"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zylcw1122"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "EU/US/JP 32802"
+    ],
+    "en": [
+     "EU/US/JP 32802"
+    ]
+   }
+  },
+  {
+   "id": "final-fantasy-resonance",
+   "title": "FINAL FANTASY RESONANCE",
+   "ppsa": [
+    "PPSA34140"
+   ],
+   "regions": [
+    "AS"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zylcw1122"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Internationale Version 31544",
+     "vereinfachtes Chinesisch"
+    ],
+    "en": [
+     "International version 31544",
+     "Simplified Chinese"
+    ]
+   }
+  },
+  {
+   "id": "final-fantasy-vii-rebirth-zarrex",
+   "title": "Final Fantasy VII Rebirth",
+   "ppsa": [
+    "PPSA08668"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zarrex"
+   ],
+   "fw": [
+    [
+     "13.60",
+     "zarrex"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "als Ordner (exFAT usw. nicht getestet)",
+     "läuft mit ampr-emu-ng 0.4.1 (zarrex, FW 13.60)"
+    ],
+    "en": [
+     "as folder (exFAT etc. not tested)",
+     "works with ampr-emu-ng 0.4.1 (zarrex, FW 13.60)"
+    ]
+   }
+  },
+  {
+   "id": "flintlock-the-siege-of-dawn-carljhonsen317-fw960",
+   "title": "Flintlock: The Siege of Dawn",
+   "ppsa": [
+    "PPSA07382"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "forspoken-muxi",
+   "title": "Forspoken Deluxe Edition",
+   "ppsa": [
+    "PPSA03984"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.020.000 (muxi)",
+     "inkl. In Tanta We Trust DLC",
+     "Backport 4.xx (muxi)",
+     "läuft mit ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 01.020.000 (muxi)",
+     "incl. In Tanta We Trust DLC",
+     "Backport 4.xx (muxi)",
+     "works with ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "forza-horizon-5",
+   "title": "Forza Horizon 5",
+   "ppsa": [
+    "PPSA22327"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "dlangamer",
+    "jamesst20"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.685.672",
+     "läuft mit ampr-emu-ng v0.3.4 (Intro-Video-Hänger behoben",
+     "Quelle: Issue #38, 11.11.2026)"
+    ],
+    "en": [
+     "Version 01.685.672",
+     "works with ampr-emu-ng v0.3.4 (intro video freeze fixed",
+     "source: issue #38, 2026-11-11)"
+    ]
+   }
+  },
+  {
+   "id": "garfield-kart-2-all-you-can-drift-carljhonsen317-fw960",
+   "title": "Garfield Kart 2: All You Can Drift",
+   "ppsa": [
+    "PPSA25839"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "ghost-of-tsushima-directors-cut",
+   "title": "Ghost of Tsushima DC",
+   "ppsa": [
+    "PPSA02225",
+    "PPSA03210"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "bmoon",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "bmoon"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "ghost-of-yotei",
+   "title": "Ghost of Yotei",
+   "ppsa": [
+    "PPSA26344"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zhangyun111",
+    "nisec_eric",
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "zhangyun111"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Complete Edition, Version v02.002.000 (muxi)",
+     "Backport 4.xx (muxi)",
+     "läuft mit ampr-emu-ng 0.3.2 und 0.3.4 (muxi)",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Complete Edition, version v02.002.000 (muxi)",
+     "Backport 4.xx (muxi)",
+     "works with ampr-emu-ng 0.3.2 and 0.3.4 (muxi)",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "ghostrunner-carljhonsen317",
+   "title": "Ghostrunner",
+   "ppsa": [
+    "PPSA03685"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "ghostrunner-2-carljhonsen317",
+   "title": "Ghostrunner 2",
+   "ppsa": [
+    "PPSA09911"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "god-of-war-ragnarok",
+   "title": "God of War Ragnarök",
+   "ppsa": [
+    "PPSA08330"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric",
+    "jamesst20",
+    "Vov4k957"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Schwarzbild",
+     "v06.006.000: läuft mit ampr-emu-ng v0.3.4",
+     "Absturz beim Start mit v0.3.3 behoben, Schwarzbild verursachte eine fehlende libScePlayGo.sprx in fakelib/ (Quelle: Issue #18, 11.11.2026)"
+    ],
+    "en": [
+     "Black screen",
+     "v06.006.000: works with ampr-emu-ng v0.3.4",
+     "launch crash fixed in v0.3.3, black screen was caused by a missing libScePlayGo.sprx in fakelib/ (source: issue #18, 2026-11-11)"
+    ]
+   }
+  },
+  {
+   "id": "god-of-war-sons-of-sparta",
+   "title": "God of War: Sons of Sparta",
+   "ppsa": [
+    "PPSA28997"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.008.001",
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "Version 01.008.001",
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "gothic-1-remake",
+   "title": "Gothic 1 Remake",
+   "ppsa": [
+    "PPSA09826"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v01.015.000",
+     "Backport 4.xx",
+     "gepackt mit ampr-emu-ng 0.3.3",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version v01.015.000",
+     "Backport 4.xx",
+     "packed with ampr-emu-ng 0.3.3",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "gran-turismo-7",
+   "title": "Gran Turismo 7",
+   "ppsa": [
+    "PPSA01317",
+    "PPSA01318"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "gta-iii-definitive-edition",
+   "title": "Grand Theft Auto III – The Definitive Edition",
+   "ppsa": [
+    "PPSA03527"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "grand-theft-auto-v-fecent",
+   "title": "Grand Theft Auto V",
+   "ppsa": [
+    "PPSA04263"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "fecent"
+   ],
+   "fw": [
+    [
+     "13.60",
+     "fecent"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v01.010.002 (fecent)",
+     "behoben in ampr-emu-ng v0.5.0 (Issue #88)",
+     "getestet mit Testbuild 34a211",
+     "Ordner-Install"
+    ],
+    "en": [
+     "Version v01.010.002 (fecent)",
+     "fixed in ampr-emu-ng v0.5.0 (issue #88)",
+     "tested with test build 34a211",
+     "folder install"
+    ]
+   }
+  },
+  {
+   "id": "grand-theft-auto-vi-jamesst20",
+   "title": "Grand Theft Auto VI",
+   "ppsa": [
+    "PPSA38500"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "jamesst20"
+   ],
+   "fw": [
+    [
+     "13.00 Pro",
+     "jamesst20"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.002.001",
+     "Ordner auf externer USB-Platte",
+     "Objekte laden teils spät (kleine Grafikfehler)",
+     "mit Backport-Patches (9.00/12.00) Absturz oder schlechte Leistung",
+     "LZ4 wird nicht unterstützt (Index zu groß), ZSTD oder Ordner verwenden",
+     "läuft mit ampr-emu-ng 0.5.1 (jamesst20, ampr-emu-ng Issue #123)"
+    ],
+    "en": [
+     "version 01.002.001",
+     "folder on external USB drive",
+     "objects sometimes load late (minor graphical glitches)",
+     "with backport patches (9.00/12.00) crash or poor performance",
+     "LZ4 not supported (index too large), use ZSTD or a plain folder",
+     "works with ampr-emu-ng 0.5.1 (jamesst20, ampr-emu-ng issue #123)"
+    ]
+   }
+  },
+  {
+   "id": "gta-san-andreas-definitive-edition",
+   "title": "Grand Theft Auto: San Andreas – The Definitive Edition",
+   "ppsa": [
+    "PPSA03524"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "gta-vice-city-definitive-edition",
+   "title": "Grand Theft Auto: Vice City – The Definitive Edition",
+   "ppsa": [
+    "PPSA03530"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "grid-legends",
+   "title": "GRID Legends",
+   "ppsa": [
+    "PPSA03864"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "betelopson",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "betelopson"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 06.001.000",
+     "läuft mit ampr-emu-ng v0.2 (Quelle: Issue #27, 08.11.2026)",
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "Version 06.001.000",
+     "works with ampr-emu-ng v0.2 (source: issue #27, 2026-11-08)",
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "gundam-breaker-4",
+   "title": "Gundam Breaker 4",
+   "ppsa": [
+    "PPSA08065"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "gylt-carljhonsen317-fw960",
+   "title": "GYLT",
+   "ppsa": [
+    "PPSA13526"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hades-ii",
+   "title": "Hades II",
+   "ppsa": [
+    "PPSA36082"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "hell-is-us-carljhonsen317-fw960",
+   "title": "Hell is Us",
+   "ppsa": [
+    "PPSA09259"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hellblade-senua-s-sacrifice-carljhonsen317-fw960",
+   "title": "Hellblade: Senua's Sacrifice",
+   "ppsa": [
+    "PPSA27581"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hollow-knight-silksong-carljhonsen317-fw960",
+   "title": "Hollow Knight: Silksong",
+   "ppsa": [
+    "PPSA12544"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hollow-knight-voidheart-edition",
+   "title": "Hollow Knight: Voidheart Ed.",
+   "ppsa": [
+    "PPSA34971"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zylcw1122",
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "horizon-zero-dawn-remastered",
+   "title": "Horizon Zero Dawn Remastered",
+   "ppsa": [
+    "PPSA13427"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.008.001",
+     "Backport 4.xx",
+     "gepackt mit ampr-emu-ng 0.3.4",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 01.008.001",
+     "Backport 4.xx",
+     "packed with ampr-emu-ng 0.3.4",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "hot-wheels-infinite-rush-carljhonsen317-fw960",
+   "title": "Hot Wheels Infinite Rush",
+   "ppsa": [
+    "PPSA22408"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hot-wheels-monster-trucks-stunt-mayhem-carljhonsen317-fw960",
+   "title": "Hot Wheels Monster Trucks: Stunt Mayhem",
+   "ppsa": [
+    "PPSA18191"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hot-wheels-unleashed-carljhonsen317-fw960",
+   "title": "Hot Wheels Unleashed",
+   "ppsa": [
+    "PPSA02324"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hot-wheels-unleashed-2-turbocharged-carljhonsen317-fw960",
+   "title": "Hot Wheels Unleashed 2: Turbocharged",
+   "ppsa": [
+    "PPSA09285"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "hot-wheels-let-s-race-ultimate-speed-carljhonsen317-fw960",
+   "title": "Hot Wheels: Let's Race Ultimate Speed",
+   "ppsa": [
+    "PPSA26501"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "indiana-jones-and-the-great-circle",
+   "title": "Indiana Jones and the Great Circle",
+   "ppsa": [
+    "PPSA26786"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v01.015.000",
+     "Backport 4.xx",
+     "gepackt mit ampr-emu-ng 0.3.4",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version v01.015.000",
+     "Backport 4.xx",
+     "packed with ampr-emu-ng 0.3.4",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "it-takes-two",
+   "title": "It Takes Two",
+   "ppsa": [
+    "PPSA02424"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "hmh715"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.500.000",
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.5, exFAT-Image)"
+    ],
+    "en": [
+     "Version 01.500.000",
+     "carljhonsen317: works (ampr-emu-ng 0.3.5, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "jet-kave-adventure-carljhonsen317-fw960",
+   "title": "Jet Kave Adventure",
+   "ppsa": [
+    "PPSA17373"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "kaiju-ancient-seal",
+   "title": "KAKU: Ancient Seal",
+   "ppsa": [
+    "PPSA30797"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3",
+     "Version 01.005"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3",
+     "Version 01.005"
+    ]
+   }
+  },
+  {
+   "id": "kingdom-come-deliverance-ii",
+   "title": "Kingdom Come: Deliverance II",
+   "ppsa": [
+    "PPSA21704"
+   ],
+   "regions": [
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.052.000",
+     "Royal Edition",
+     "läuft fehlerfrei",
+     "Backport 4.xx",
+     "gepackt mit ampr-emu-ng 0.3.4",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 01.052.000",
+     "Royal Edition",
+     "runs without errors",
+     "Backport 4.xx",
+     "packed with ampr-emu-ng 0.3.4",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "kingdom-hearts-collection-i-iii",
+   "title": "KINGDOM HEARTS Collection [I～III]",
+   "ppsa": [
+    "PPSA35901"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "chenlidong"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Kingdom Hearts III hat keine eigene PS5-Version (PS4 = CUSA15072)",
+     "getestet wurde vermutlich diese Sammlung"
+    ],
+    "en": [
+     "Kingdom Hearts III has no standalone PS5 version (PS4 = CUSA15072)",
+     "the tested title is probably this collection"
+    ]
+   }
+  },
+  {
+   "id": "koumajou-remilia-scarlet-symphony",
+   "title": "Koumajou Remilia Scarlet Symphony",
+   "ppsa": [
+    "PPSA17203"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "betelopson"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version v1.000.002",
+     "läuft mit ampr-emu-ng v0.3.4 (Quelle: Issue #42, 11.11.2026)"
+    ],
+    "en": [
+     "Version v1.000.002",
+     "works with ampr-emu-ng v0.3.4 (source: issue #42, 2026-11-11)"
+    ]
+   }
+  },
+  {
+   "id": "kusan-city-of-wolves",
+   "title": "Kusan: City of Wolves",
+   "ppsa": [
+    "PPSA29617"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "aiwo1986"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "kyoto-xanadu",
+   "title": "KYOTO XANADU -the Blooming Phantom-",
+   "ppsa": [
+    "PPSA36992"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Neuerscheinung von Falcom"
+    ],
+    "en": [
+     "New release from Falcom"
+    ]
+   }
+  },
+  {
+   "id": "legacy-of-kain-soul-reaver-carljhonsen317",
+   "title": "Legacy of Kain: Soul Reaver 1 & 2 Remastered",
+   "ppsa": [
+    "PPSA18152"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "lego-batman-legacy-of-the-dark-knight",
+   "title": "LEGO Batman: Legacy of the Dark Knight",
+   "ppsa": [
+    "PPSA16833"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "hmh715"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Neuerscheinung vom 26.05.2026, nicht das alte LEGO Batman von 2008",
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "New release of 2026-05-26, not the old 2008 LEGO Batman",
+     "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "lego-harry-potter-collection",
+   "title": "LEGO Harry Potter Collection",
+   "ppsa": [
+    "PPSA22946"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "lego-horizon-adventures",
+   "title": "LEGO Horizon Adventures",
+   "ppsa": [
+    "PPSA14632"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "lego-star-wars-the-skywalker-saga",
+   "title": "LEGO Star Wars: The Skywalker Saga",
+   "ppsa": [
+    "PPSA01864"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "lego-voyagers",
+   "title": "LEGO Voyagers",
+   "ppsa": [
+    "PPSA23732"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "lies-of-p",
+   "title": "Lies of P",
+   "ppsa": [
+    "PPSA10621"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "fdong"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.012 / 53 GB"
+    ],
+    "en": [
+     "Version 01.012 / 53 GB"
+    ]
+   }
+  },
+  {
+   "id": "life-is-strange-double-exposure-carljhonsen317-fw960",
+   "title": "Life is Strange: Double Exposure",
+   "ppsa": [
+    "PPSA16106"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "like-a-dragon-infinite-wealth",
+   "title": "Like a Dragon: Infinite Wealth",
+   "ppsa": [
+    "PPSA06435"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zylcw1122"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "like-a-dragon-pirate-yakuza-in-hawaii-carljhonsen317-fw960",
+   "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+   "ppsa": [
+    "PPSA24478"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "lollipop-chainsaw-repop-carljhonsen317-fw960",
+   "title": "Lollipop Chainsaw RePoP",
+   "ppsa": [
+    "PPSA21837"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "looney-tunes-wacky-world-of-sports",
+   "title": "Looney Tunes: Wacky World of Sports",
+   "ppsa": [
+    "PPSA19563"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "mafia-the-old-country",
+   "title": "Mafia: The Old Country",
+   "ppsa": [
+    "PPSA14299"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "tnnuy23-dot"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Läuft mit ampr-emu-ng v0.3.3 (Quelle: Issue #34, 08.11.2026)"
+    ],
+    "en": [
+     "Works with ampr-emu-ng v0.3.3 (source: issue #34, 2026-11-08)"
+    ]
+   }
+  },
+  {
+   "id": "maneater-carljhonsen317",
+   "title": "Maneater",
+   "ppsa": [
+    "PPSA01862"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "martha-is-dead-carljhonsen317-fw960",
+   "title": "Martha Is Dead",
+   "ppsa": [
+    "PPSA02006"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "marvels-avengers-psksuffsmp",
+   "title": "Marvel's Avengers",
+   "ppsa": [
+    "PPSA01631"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "psksuffsmp"
+   ],
+   "fw": [
+    [
+     "13.60 Pro",
+     "psksuffsmp"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v01.000.055 (psksuffsmp)",
+     "behoben in ampr-emu-ng v0.5.0 (Issue #103)",
+     "getestet mit Testbuild 1c80a6",
+     "Ordner-Install"
+    ],
+    "en": [
+     "Version v01.000.055 (psksuffsmp)",
+     "fixed in ampr-emu-ng v0.5.0 (issue #103)",
+     "tested with test build 1c80a6",
+     "folder install"
+    ]
+   }
+  },
+  {
+   "id": "marvels-spider-man-2",
+   "title": "Marvel's Spider-Man 2",
+   "ppsa": [
+    "PPSA08338"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "tnnuy23-dot",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "tnnuy23-dot"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.005.001",
+     "läuft mit ampr-emu-ng v0.3.3 (Schwarzbild mit v0.3.2",
+     "Quelle: Issues #31, #34, 08.11.2026)",
+     "carljhonsen317: läuft (Version 01.005.001, ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "Version 01.005.001",
+     "works with ampr-emu-ng v0.3.3 (black screen with v0.3.2",
+     "source: issues #31, #34, 2026-11-08)",
+     "carljhonsen317: works (version 01.005.001, ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "spider-man-remastered",
+   "title": "Marvel's Spider-Man Remastered",
+   "ppsa": [
+    "PPSA01469"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "spider-man-miles-morales",
+   "title": "Marvel's Spider-Man: Miles Morales",
+   "ppsa": [
+    "PPSA01417"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "marvels-wolverine",
+   "title": "Marvel's Wolverine",
+   "ppsa": [
+    "PPSA03671"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD",
+    "LZ4"
+   ],
+   "testers": [
+    "tiga6367",
+    "hmh715",
+    "nisec_eric",
+    "muxi",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "tiga6367"
+    ],
+    [
+     "11.00",
+     "tiga6367"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version v01.001.005 (muxi)",
+     "Backport 4.xx (muxi)",
+     "läuft mit ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT-Image",
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "Version v01.001.005 (muxi)",
+     "Backport 4.xx (muxi)",
+     "works with ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT image",
+     "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "metal-gear-solid-carljhonsen317-fw960",
+   "title": "METAL GEAR SOLID",
+   "ppsa": [
+    "PPSA14363"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "metal-gear-solid-2-sons-of-liberty-carljhonsen317-fw960",
+   "title": "METAL GEAR SOLID 2: Sons of Liberty",
+   "ppsa": [
+    "PPSA14396"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "metal-gear-solid-3-snake-eater-carljhonsen317-fw960",
+   "title": "METAL GEAR SOLID 3: Snake Eater",
+   "ppsa": [
+    "PPSA14404"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "metal-gear-solid-delta-snake-eater-carljhonsen317-fw960",
+   "title": "METAL GEAR SOLID Δ: SNAKE EATER",
+   "ppsa": [
+    "PPSA15304"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "minecraft-legends-carljhonsen317-fw960",
+   "title": "Minecraft Legends",
+   "ppsa": [
+    "PPSA05510"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "monster-hunter-wilds",
+   "title": "Monster Hunter Wilds",
+   "ppsa": [
+    "PPSA07862"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "椒盐洋芋"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "monster-truck-championship-carljhonsen317-fw960",
+   "title": "Monster Truck Championship",
+   "ppsa": [
+    "PPSA01901"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "mortal-shell-enhanced-edition-carljhonsen317-fw960",
+   "title": "Mortal Shell: Enhanced Edition",
+   "ppsa": [
+    "PPSA02868"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "motogp-26",
+   "title": "MotoGP 26",
+   "ppsa": [
+    "PPSA32557"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "mxgp-26",
+   "title": "MXGP 26: The Official Game",
+   "ppsa": [
+    "PPSA30839"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "nba-2k27",
+   "title": "NBA 2K27",
+   "ppsa": [
+    "PPSA35889"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "need-for-speed-unbound",
+   "title": "Need for Speed Unbound",
+   "ppsa": [
+    "PPSA01717"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "new-super-lucky-s-tale",
+   "title": "New Super Lucky's Tale",
+   "ppsa": [
+    "PPSA34823"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "ninja-gaiden-2-black-carljhonsen317-fw960",
+   "title": "NINJA GAIDEN 2 Black",
+   "ppsa": [
+    "PPSA26679"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "ninja-gaiden-4",
+   "title": "Ninja Gaiden 4",
+   "ppsa": [],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "www14213",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "www14213"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "ninja-gaiden-ragebound-carljhonsen317-fw960",
+   "title": "Ninja Gaiden: Ragebound",
+   "ppsa": [
+    "PPSA28002"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "nioh-3",
+   "title": "Nioh 3",
+   "ppsa": [
+    "PPSA32786",
+    "PPSA32785"
+   ],
+   "regions": [
+    "HK",
+    "EU"
+   ],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "kofdaibin",
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "kofdaibin"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.040.020 (muxi)",
+     "Backport 4.xx (muxi)",
+     "läuft mit ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 01.040.020 (muxi)",
+     "Backport 4.xx (muxi)",
+     "works with ampr-emu-ng 0.4.1 (muxi)",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "octopath-traveler-0",
+   "title": "Octopath Traveler 0",
+   "ppsa": [
+    "PPSA28495"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zylcw1122"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "JP-SKU 28492"
+    ],
+    "en": [
+     "JP SKU 28492"
+    ]
+   }
+  },
+  {
+   "id": "one-piece-pirate-warriors-4",
+   "title": "One Piece: Pirate Warriors 4",
+   "ppsa": [
+    "PPSA27500"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "onimusha-way-of-the-sword",
+   "title": "Onimusha: Way of the Sword",
+   "ppsa": [
+    "PPSA27836"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric",
+    "fdong"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.000 / 42 GB (fdong)"
+    ],
+    "en": [
+     "Version 01.000 / 42 GB (fdong)"
+    ]
+   }
+  },
+  {
+   "id": "overcooked-all-you-can-eat",
+   "title": "Overcooked! All You Can Eat",
+   "ppsa": [
+    "PPSA01528"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "pragmata",
+   "title": "Pragmata",
+   "ppsa": [
+    "PPSA02530"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.300.000 / 35 GB",
+     "offiziell ohne Chinesisch"
+    ],
+    "en": [
+     "Version 01.300.000 / 35 GB",
+     "no official Chinese"
+    ]
+   }
+  },
+  {
+   "id": "prince-of-persia-the-lost-crown-carljhonsen317",
+   "title": "Prince of Persia: The Lost Crown",
+   "ppsa": [
+    "PPSA10067"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "ratchet-and-clank-rift-apart",
+   "title": "Ratchet & Clank: Rift Apart",
+   "ppsa": [
+    "PPSA01474"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric",
+    "RGdevz",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "nisec_eric"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Schwarzbild",
+     "v01.005.003: läuft mit ampr-emu-ng v0.3.3 (mit v0.3.2 Schwarzbild",
+     "Quelle: Issue #19, 08.11.2026)",
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.5, exFAT-Image)"
+    ],
+    "en": [
+     "Black screen",
+     "v01.005.003: works with ampr-emu-ng v0.3.3 (black screen with v0.3.2",
+     "source: issue #19, 2026-11-08)",
+     "carljhonsen317: works (ampr-emu-ng 0.3.5, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "re4-remake-gold",
+   "title": "RE4 Remake Gold",
+   "ppsa": [
+    "PPSA07411"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zylcw1122"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "US-Basisspiel und Gold-Edition mit gleicher ID",
+     "Asien-Gold-Edition 09418"
+    ],
+    "en": [
+     "US base game and Gold Edition share the same ID",
+     "Asia Gold Edition 09418"
+    ]
+   }
+  },
+  {
+   "id": "ready-or-not",
+   "title": "Ready or Not",
+   "ppsa": [
+    "PPSA18605"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "q751733367q"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "reanimal",
+   "title": "REANIMAL",
+   "ppsa": [
+    "PPSA23372"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "mukecool"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Demo: PPSA29683"
+    ],
+    "en": [
+     "Demo: PPSA29683"
+    ]
+   }
+  },
+  {
+   "id": "resident-evil-2-remake",
+   "title": "Resident Evil 2",
+   "ppsa": [
+    "PPSA04290"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "mukecool"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Native PS5-Version"
+    ],
+    "en": [
+     "Native PS5 version"
+    ]
+   }
+  },
+  {
+   "id": "resident-evil-3-remake",
+   "title": "Resident Evil 3",
+   "ppsa": [
+    "PPSA03954"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "mukecool"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Native PS5-Version"
+    ],
+    "en": [
+     "Native PS5 version"
+    ]
+   }
+  },
+  {
+   "id": "resident-evil-requiem",
+   "title": "Resident Evil Requiem",
+   "ppsa": [
+    "PPSA30803"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "jhmai1212",
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "unidentified-p-030",
+   "title": "Resonance: A Plague Tale Legacy",
+   "ppsa": [
+    "PPSA30601"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "fdong",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "fdong"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.002.000 / 66 GB",
+     "Name nicht eindeutig identifiziert, Originalnamen des Downloads prüfen",
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)",
+     "Titel identifiziert"
+    ],
+    "en": [
+     "Version 01.002.000 / 66 GB",
+     "name not clearly identified, check the original download name",
+     "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)",
+     "title identified"
+    ]
+   }
+  },
+  {
+   "id": "returnal",
+   "title": "Returnal",
+   "ppsa": [
+    "PPSA01287"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "www14213"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Asien-SKU HP9000-PPSA01287"
+    ],
+    "en": [
+     "Asia SKU HP9000-PPSA01287"
+    ]
+   }
+  },
+  {
+   "id": "richman-11",
+   "title": "Richman 11",
+   "ppsa": [
+    "PPSA16960"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "rise-of-the-ronin",
+   "title": "Rise of the Ronin",
+   "ppsa": [
+    "PPSA04539",
+    "PPSA04540"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "铉的小恶魔",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "铉的小恶魔"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "saros",
+   "title": "SAROS",
+   "ppsa": [
+    "PPSA07634"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "jhmai1212"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "US-SKU 07632"
+    ],
+    "en": [
+     "US SKU 07632"
+    ]
+   }
+  },
+  {
+   "id": "hellblade-ii-senuas-saga",
+   "title": "Senua's Saga: Hellblade II",
+   "ppsa": [
+    "PPSA25991"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "mukecool",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "mukecool"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "shadow-warrior-3-carljhonsen317-fw960",
+   "title": "Shadow Warrior 3",
+   "ppsa": [
+    "PPSA07817"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "silent-hill-townfall",
+   "title": "SILENT HILL: Townfall",
+   "ppsa": [
+    "PPSA33286"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "skydances-behemoth",
+   "title": "Skydance's BEHEMOTH",
+   "ppsa": [
+    "PPSA04962"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "kuramafly"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "PSVR2"
+    ],
+    "en": [
+     "PSVR2"
+    ]
+   }
+  },
+  {
+   "id": "smurfs-kart-carljhonsen317-fw960",
+   "title": "Smurfs Kart",
+   "ppsa": [
+    "PPSA14050"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "sonic-frontiers",
+   "title": "Sonic Frontiers",
+   "ppsa": [
+    "PPSA03831"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "hmh715"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.041.000",
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.5, exFAT-Image)"
+    ],
+    "en": [
+     "Version 01.041.000",
+     "carljhonsen317: works (ampr-emu-ng 0.3.5, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "sonic-origins-plus-carljhonsen317-fw960",
+   "title": "Sonic Origins Plus",
+   "ppsa": [
+    "PPSA05325"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "sonic-racing-crossworlds",
+   "title": "Sonic Racing: CrossWorlds",
+   "ppsa": [
+    "PPSA08804"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "sonic-superstars-carljhonsen317-fw960",
+   "title": "Sonic Superstars",
+   "ppsa": [
+    "PPSA06888"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "sonic-x-shadow-generations-carljhonsen317-fw960",
+   "title": "Sonic X Shadow Generations",
+   "ppsa": [
+    "PPSA17597"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "south-of-midnight-carljhonsen317-fw960",
+   "title": "South of Midnight",
+   "ppsa": [
+    "PPSA29642"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "split-fiction",
+   "title": "Split Fiction",
+   "ppsa": [
+    "PPSA08560"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric",
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "spongebob-squarepants-titans-of-the-tide",
+   "title": "SpongeBob SquarePants: Titans of the Tide",
+   "ppsa": [
+    "PPSA26893"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "star-wars-jedi-fallen-order-carljhonsen317-fw960",
+   "title": "Star Wars Jedi: Fallen Order",
+   "ppsa": [
+    "PPSA02199"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "star-wars-jedi-survivor-carljhonsen317-fw960",
+   "title": "Star Wars Jedi: Survivor",
+   "ppsa": [
+    "PPSA07783"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "star-wars-galactic-racer",
+   "title": "Star Wars: Galactic Racer",
+   "ppsa": [
+    "PPSA28416"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "hmh715"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "carljhonsen317: works (ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "stellar-blade",
+   "title": "Stellar Blade",
+   "ppsa": [
+    "PPSA13197"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "bmoon",
+    "hmh715",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "bmoon"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "carljhonsen317: läuft (ampr-emu-ng 0.3.5, exFAT-Image)"
+    ],
+    "en": [
+     "carljhonsen317: works (ampr-emu-ng 0.3.5, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "stray-carljhonsen317-fw960",
+   "title": "Stray",
+   "ppsa": [
+    "PPSA02100"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "street-fighter-6",
+   "title": "Street Fighter 6",
+   "ppsa": [
+    "PPSA02632"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "yueliang137"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "syberia-remastered-carljhonsen317-fw960",
+   "title": "Syberia Remastered",
+   "ppsa": [
+    "PPSA30140"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "syberia-the-world-before-carljhonsen317-fw960",
+   "title": "Syberia: The World Before",
+   "ppsa": [
+    "PPSA02777"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "tekken-8",
+   "title": "TEKKEN 8",
+   "ppsa": [
+    "PPSA10595"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "the-blood-of-dawnwalker",
+   "title": "The Blood of Dawnwalker",
+   "ppsa": [
+    "PPSA28000"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "the-dark-pictures-anthology-directive-8020-carljhonsen317-fw960",
+   "title": "The Dark Pictures Anthology: Directive 8020",
+   "ppsa": [
+    "PPSA16384"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "elder-scrolls-iv-oblivion-remastered",
+   "title": "The Elder Scrolls IV: Oblivion Remastered",
+   "ppsa": [
+    "PPSA21203"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.512.105",
+     "Backport 4.xx",
+     "gepackt mit ampr-emu-ng 0.3.4",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 01.512.105",
+     "Backport 4.xx",
+     "packed with ampr-emu-ng 0.3.4",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "the-first-berserker-khazan",
+   "title": "The First Berserker: Khazan",
+   "ppsa": [
+    "PPSA20447"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "muxi"
+   ],
+   "fw": [
+    [
+     "4.03",
+     "muxi"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Version 01.021.003",
+     "Backport 4.xx",
+     "gepackt mit ampr-emu-ng 0.3.4",
+     "exFAT-Image"
+    ],
+    "en": [
+     "Version 01.021.003",
+     "Backport 4.xx",
+     "packed with ampr-emu-ng 0.3.4",
+     "exFAT image"
+    ]
+   }
+  },
+  {
+   "id": "the-knight-witch",
+   "title": "The Knight Witch",
+   "ppsa": [
+    "PPSA08045"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "aiwo1986"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "the-last-of-us-part-i",
+   "title": "The Last of Us Part I",
+   "ppsa": [
+    "PPSA07644",
+    "PPSA07642"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715",
+    "nisec_eric",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "hmh715"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "In der Problemtabelle zu klären (widersprüchliche Ergebnisse)",
+     "Laut Netz lauffähig",
+     "P-063 (hmh715): läuft",
+     "Zu bestätigen",
+     "carljhonsen317: läuft (Version 02.002.000, ampr-emu-ng 0.3.3, exFAT-Image)"
+    ],
+    "en": [
+     "To be clarified in the problem table (conflicting results)",
+     "Reported to work online",
+     "P-063 (hmh715): works",
+     "To be confirmed",
+     "carljhonsen317: works (version 02.002.000, ampr-emu-ng 0.3.3, exFAT image)"
+    ]
+   }
+  },
+  {
+   "id": "the-last-of-us-part-ii-remastered",
+   "title": "The Last of Us Part II Remastered",
+   "ppsa": [
+    "PPSA15508"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.3"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.3"
+    ]
+   }
+  },
+  {
+   "id": "the-rogue-prince-of-persia",
+   "title": "The Rogue Prince of Persia",
+   "ppsa": [
+    "PPSA28155"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "the-smurfs-2-carljhonsen317",
+   "title": "The Smurfs 2: The Prisoner of the Green Stone",
+   "ppsa": [
+    "PPSA16716"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "the-smurfs-dreams",
+   "title": "The Smurfs: Dreams",
+   "ppsa": [
+    "PPSA21607"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "tiebreak-grand-slam-edition",
+   "title": "TIEBREAK – Grand Slam Edition",
+   "ppsa": [
+    "PPSA14453"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "tintin-reporter-cigars-of-the-pharaoh-carljhonsen317-fw960",
+   "title": "Tintin Reporter: Cigars of the Pharaoh",
+   "ppsa": [
+    "PPSA13927"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "tmnt-cowabunga-collection",
+   "title": "TMNT: The Cowabunga Collection",
+   "ppsa": [
+    "PPSA04489"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "tomb-raider-i-iii-remastered-carljhonsen317",
+   "title": "Tomb Raider I-III Remastered Starring Lara Croft",
+   "ppsa": [
+    "PPSA16901"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "tomb-raider-iv-vi-remastered-carljhonsen317",
+   "title": "Tomb Raider IV-VI Remastered",
+   "ppsa": [
+    "PPSA18154"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "tomb-raider-legend-carljhonsen317",
+   "title": "Tomb Raider Legend",
+   "ppsa": [
+    "PPSA22453"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317)"
+    ]
+   }
+  },
+  {
+   "id": "totally-accurate-battle-simulator",
+   "title": "Totally Accurate Battle Simulator",
+   "ppsa": [
+    "PPSA06081"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "aiwo1986"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "toy-story-3-complete-edition",
+   "title": "Toy Story 3: Complete Edition",
+   "ppsa": [
+    "PPSA33626"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "hmh715"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Remake vom Oktober 2026, offiziell ohne Chinesisch"
+    ],
+    "en": [
+     "Remake of October 2026, no official Chinese"
+    ]
+   }
+  },
+  {
+   "id": "trails-in-the-sky-1st",
+   "title": "Trails in the Sky 1st",
+   "ppsa": [
+    "PPSA30117"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "US 28465"
+    ],
+    "en": [
+     "US 28465"
+    ]
+   }
+  },
+  {
+   "id": "trails-in-the-sky-2nd",
+   "title": "Trails in the Sky 2nd",
+   "ppsa": [
+    "PPSA35304"
+   ],
+   "regions": [
+    "HK"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "nisec_eric"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Erschienen am 17.09.2026, vereinfachtes Chinesisch"
+    ],
+    "en": [
+     "Released 2026-09-17, Simplified Chinese"
+    ]
+   }
+  },
+  {
+   "id": "turok-carljhonsen317-fw960",
+   "title": "Turok",
+   "ppsa": [
+    "PPSA24558"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.4.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "turok-2-seeds-of-evil-carljhonsen317-fw960",
+   "title": "Turok 2: Seeds of Evil",
+   "ppsa": [
+    "PPSA24560"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "turok-3-shadow-of-oblivion-carljhonsen317-fw960",
+   "title": "Turok 3: Shadow of Oblivion",
+   "ppsa": [
+    "PPSA19936"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "ultros",
+   "title": "Ultros",
+   "ppsa": [
+    "PPSA16280"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "aiwo1986"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "unicorn-overlord",
+   "title": "Unicorn Overlord",
+   "ppsa": [
+    "PPSA09894"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "zylcw1122"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Sony-Seite nennt zusätzlich PPSA20318 (vermutlich weitere SKU)"
+    ],
+    "en": [
+     "Sony page also lists PPSA20318 (probably another SKU)"
+    ]
+   }
+  },
+  {
+   "id": "until-dawn",
+   "title": "Until Dawn",
+   "ppsa": [
+    "PPSA15421"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "11.00",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "gepackt mit ampr-emu-ng 0.3.5"
+    ],
+    "en": [
+     "exFAT image",
+     "packed with ampr-emu-ng 0.3.5"
+    ]
+   }
+  },
+  {
+   "id": "vertigo-2",
+   "title": "Vertigo 2",
+   "ppsa": [
+    "PPSA18102"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "kuramafly"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "PSVR2 erforderlich"
+    ],
+    "en": [
+     "PSVR2 required"
+    ]
+   }
+  },
+  {
+   "id": "warhammer-40000-space-marine-2",
+   "title": "Warhammer 40,000: Space Marine 2",
+   "ppsa": [
+    "PPSA04451"
+   ],
+   "regions": [
+    "HK",
+    "EU"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "mukecool"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "US 04452",
+     "Gold-Eintrag bei Feilong Pocket ebenfalls US 04452"
+    ],
+    "en": [
+     "US 04452",
+     "Gold entry at Feilong Pocket is also US 04452"
+    ]
+   }
+  },
+  {
+   "id": "wrc-10",
+   "title": "WRC 10 FIA World Rally Championship",
+   "ppsa": [
+    "PPSA03589"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "椒盐洋芋"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "0.3.2: Schwarzbild",
+     "nach Update auf libSceAmpr-0.3.3.sprx läuft es normal (Erfolg mit 0.3.3)",
+     "PPSA vom Tester angegeben"
+    ],
+    "en": [
+     "0.3.2: black screen",
+     "runs normally after updating to libSceAmpr-0.3.3.sprx (success with 0.3.3)",
+     "PPSA provided by tester"
+    ]
+   }
+  },
+  {
+   "id": "wrc-generations",
+   "title": "WRC Generations",
+   "ppsa": [
+    "PPSA07580",
+    "PPSA07579"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "椒盐洋芋"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [],
+    "en": []
+   }
+  },
+  {
+   "id": "wuchang-fallen-feathers",
+   "title": "WUCHANG: Fallen Feathers",
+   "ppsa": [
+    "PPSA09518"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "wupeng2",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "wupeng2"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "SKU UP4040-PPSA09518 (Deluxe-Edition mit gleicher ID)",
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "SKU UP4040-PPSA09518 (Deluxe Edition has the same ID)",
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.1 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "wwe-2k26",
+   "title": "WWE 2K26",
+   "ppsa": [
+    "PPSA34299"
+   ],
+   "regions": [
+    "US"
+   ],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "tnnuy23-dot"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version v01.018",
+     "Backport 4.xx+",
+     "läuft mit ampr-emu-ng v0.3.3 (Quelle: Issue #34, 08.11.2026)"
+    ],
+    "en": [
+     "Version v01.018",
+     "Backport 4.xx+",
+     "works with ampr-emu-ng v0.3.3 (source: issue #34, 2026-11-08)"
+    ]
+   }
+  },
+  {
+   "id": "yakuza-0-director-s-cut-carljhonsen317-fw960",
+   "title": "Yakuza 0 Director's Cut",
+   "ppsa": [
+    "PPSA31327"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "yakuza-kiwami-carljhonsen317-fw960",
+   "title": "Yakuza Kiwami",
+   "ppsa": [
+    "PPSA31334"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "yakuza-kiwami-2-carljhonsen317-fw960",
+   "title": "Yakuza Kiwami 2",
+   "ppsa": [
+    "PPSA31333"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "yakuza-kiwami-3-dark-ties",
+   "title": "Yakuza Kiwami 3 & Dark Ties",
+   "ppsa": [
+    "PPSA30223"
+   ],
+   "regions": [],
+   "results": [
+    "pass",
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "椒盐洋芋",
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "椒盐洋芋"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "Enthält 3 Ableger (u. a. Dark Ties)",
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "Includes 3 spin-offs (incl. Dark Ties)",
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  },
+  {
+   "id": "yakuza-like-a-dragon",
+   "title": "Yakuza: Like a Dragon",
+   "ppsa": [
+    "PPSA02690"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "fdong"
+   ],
+   "fw": [],
+   "notes": {
+    "de": [
+     "Version 01.003 / 43 GB"
+    ],
+    "en": [
+     "Version 01.003 / 43 GB"
+    ]
+   }
+  },
+  {
+   "id": "yakuza-like-a-dragon-hero-edition-carljhonsen317-fw960",
+   "title": "Yakuza: Like a Dragon Hero Edition",
+   "ppsa": [
+    "PPSA02383"
+   ],
+   "regions": [],
+   "results": [
+    "pass"
+   ],
+   "formats": [
+    "ZSTD"
+   ],
+   "testers": [
+    "carljhonsen317"
+   ],
+   "fw": [
+    [
+     "9.60",
+     "carljhonsen317"
+    ]
+   ],
+   "notes": {
+    "de": [
+     "exFAT-Image",
+     "läuft mit ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ],
+    "en": [
+     "exFAT image",
+     "works with ampr-emu-ng 0.5.0 (carljhonsen317, FW 9.60)"
+    ]
+   }
+  }
+ ]
+}

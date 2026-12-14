@@ -5,7 +5,7 @@
 **English** | [Deutsch](README.de.md)
 
 Overview of which PS5 games run as ZSTD- or LZ4-compressed backups (e.g. `.ffpfsc, .exFAT, .ffpkg`).
-The list is updated automatically every day.
+The list is extended as new test reports come in.
 
 ## Download
 
@@ -15,13 +15,13 @@ The list is updated automatically every day.
 See the [CHANGELOG](CHANGELOG.md) for what is new. In the PDF, new and changed games are marked
 `[NEW]` / `[CHANGED]` and highlighted in blue.
 
-## Status: 2026-12-03
+## Status: 2026-12-14
 
-217 games
+220 games
 
 | Status | Count |
 |---|---|
-| Works | 216 |
+| Works | 219 |
 | Does not run | 1 |
 | Conflicting | 0 |
 | Unconfirmed | 0 |
@@ -51,7 +51,7 @@ actually run in this compressed form. The "Format" column states which algorithm
 ## Note on firmware (column "FW")
 
 The "FW" column shows the PS5 firmware used for the test. For muxi's reports this is 4.03, for carljhonsen317's
-reports 11.00 (as stated by the testers). An asterisk (*) means it is known for only some of the game's reports. The source database rarely lists the firmware; a "–" means it is unknown.
+reports 11.00 (as stated by the testers). An asterisk (*) means it is known for only some of the game's reports. A "–" means it is unknown.
 
 ## Note on muxi's tests
 
@@ -59,10 +59,11 @@ muxi packs all titles as exFAT images. This should not matter for whether a titl
 
 ## Source and licence
 
-Data: [PS5 ZSTD Compatibility Database](https://theweil.github.io/PS5-ZSTD-Compatibility/)
-([GitHub](https://github.com/Theweil/PS5-ZSTD-Compatibility)), licence CC BY 4.0. Notes were translated from
-Chinese; tester nicknames are as in the original. Own additions are in `data/manual.json` (e.g. Gothic 1 Remake,
-tested by muxi) until the source lists them. Chinese notes without a translation in `data/translations_en.json`
-are omitted.
+Based on the PS5 ZSTD Compatibility Database by Theweil (licence
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The site has been offline since December 2026; the last
+state taken over is in `data/base.json`. Compared with the original, notes were translated from Chinese, entries were
+merged and own test reports were added. New reports are in `data/manual.json`. They come from testers of this list
+and from the [ampr-emu-ng](https://github.com/quer3q/ampr-emu-ng/issues) issues. Tester nicknames are as in the
+original.
 
 Built with `python build.py` (requires `reportlab`).

@@ -1,8 +1,6 @@
 name: Update list
 
 on:
-  schedule:
-    - cron: "13 19 * * *"   # daily 19:13 UTC
   workflow_dispatch:
 
 permissions:

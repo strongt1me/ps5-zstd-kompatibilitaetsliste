@@ -5,7 +5,7 @@
 [English](README.md) | **Deutsch**
 
 Deutsche Übersicht, welche PS5-Spiele als ZSTD- oder LZ4-komprimiertes Backup (z. B. `.ffpfsc, .exFAT, .ffpkg, usw.`) laufen.
-Die Liste wird täglich automatisch aktualisiert.
+Die Liste wird laufend mit neuen Testberichten ergänzt.
 
 ## Download
 
@@ -15,13 +15,13 @@ Die Liste wird täglich automatisch aktualisiert.
 Was neu ist, steht im [CHANGELOG](CHANGELOG.de.md). In der PDF sind neue und geänderte Spiele mit
 `[NEU]` bzw. `[GEÄNDERT]` markiert und blau hinterlegt.
 
-## Stand: 2026-12-03
+## Stand: 2026-12-14
 
-217 Spiele
+220 Spiele
 
 | Status | Anzahl |
 |---|---|
-| Läuft | 216 |
+| Läuft | 219 |
 | Läuft nicht | 1 |
 | Widersprüchlich | 0 |
 | Unbestätigt | 0 |
@@ -53,8 +53,7 @@ in Echtzeit. Die Liste zeigt, welche Spiele in dieser komprimierten Form tatsäc
 ## Hinweis zur Firmware (Spalte „FW“)
 
 Die Spalte „FW“ nennt die PS5-Firmware, mit der getestet wurde. Bei den Berichten von muxi ist das 4.03, bei den
-Berichten von carljhonsen317 11.00 (Angabe der Tester). Ein Stern (*) heißt: nur für einen Teil der Berichte des Spiels bekannt. Die Quelldatenbank nennt die Firmware nur selten; ein „–“
-heißt, dass sie nicht bekannt ist.
+Berichten von carljhonsen317 11.00 (Angabe der Tester). Ein Stern (*) heißt: nur für einen Teil der Berichte des Spiels bekannt. Ein „–“ heißt, dass sie nicht bekannt ist.
 
 ## Hinweis zu den Tests von muxi
 
@@ -63,10 +62,11 @@ ist aber erwähnenswert.
 
 ## Quelle und Lizenz
 
-Daten: [PS5 ZSTD Compatibility Database](https://theweil.github.io/PS5-ZSTD-Compatibility/)
-([GitHub](https://github.com/Theweil/PS5-ZSTD-Compatibility)), Lizenz CC BY 4.0. Hinweise wurden aus dem
-Chinesischen übersetzt; Tester-Nicknames stehen im Original. Eigene Ergänzungen stehen in
-`data/manual.json` (z. B. Gothic 1 Remake, Test von muxi), bis die Quelle sie führt.
-Chinesische Hinweise, die noch keine Übersetzung in `data/translations.json` haben, werden ausgelassen.
+Grundlage ist die PS5 ZSTD Compatibility Database von Theweil (Lizenz
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Die Seite ist seit Dezember 2026 offline; ihr letzter hier
+übernommener Stand liegt in `data/base.json`. Gegenüber dem Original wurden die Hinweise aus dem Chinesischen
+übersetzt, Einträge zusammengefasst und eigene Testberichte ergänzt. Neue Berichte stehen in `data/manual.json`.
+Sie stammen von Testern der Liste und aus den Issues von
+[ampr-emu-ng](https://github.com/quer3q/ampr-emu-ng/issues). Tester-Nicknames stehen im Original.
 
 Gebaut mit `python build.py` (benötigt `reportlab`).
